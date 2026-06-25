@@ -1,0 +1,1 @@
+exec(open("src/dashboard/pages/4_AI_Predictions.py", encoding="utf-8").read())

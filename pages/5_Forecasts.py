@@ -1,0 +1,1 @@
+exec(open("src/dashboard/pages/5_Forecasts.py", encoding="utf-8").read())

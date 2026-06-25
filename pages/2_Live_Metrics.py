@@ -1,0 +1,1 @@
+exec(open("src/dashboard/pages/2_Live_Metrics.py", encoding="utf-8").read())

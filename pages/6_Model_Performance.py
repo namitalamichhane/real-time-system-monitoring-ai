@@ -1,0 +1,1 @@
+exec(open("src/dashboard/pages/6_Model_Performance.py", encoding="utf-8").read())

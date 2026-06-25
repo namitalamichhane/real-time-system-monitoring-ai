@@ -1,0 +1,1 @@
+exec(open("src/dashboard/pages/3_Alerts.py", encoding="utf-8").read())
