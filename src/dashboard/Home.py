@@ -1,8 +1,15 @@
 import sys
 from pathlib import Path
 
-project_root = Path(__file__).resolve().parents[2]
-sys.path.append(str(project_root))
+# Find the project root directory safely without crashing on shallow container paths
+current_path = Path(__file__).resolve()
+try:
+    project_root = current_path.parents[2] if len(current_path.parents) > 2 else current_path.parent
+except IndexError:
+    project_root = Path.cwd()
+
+if str(project_root) not in sys.path:
+    sys.path.append(str(project_root))
 
 import streamlit as st
 

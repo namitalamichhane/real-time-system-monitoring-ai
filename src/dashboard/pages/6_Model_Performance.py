@@ -1,8 +1,14 @@
 import sys
 from pathlib import Path
 
-project_root = Path(__file__).resolve().parents[3]
-sys.path.append(str(project_root))
+current_path = Path(__file__).resolve()
+try:
+    project_root = current_path.parents[3] if len(current_path.parents) > 3 else Path.cwd()
+except IndexError:
+    project_root = Path.cwd()
+
+if str(project_root) not in sys.path:
+    sys.path.append(str(project_root))
 
 import streamlit as st
 import pandas as pd
